@@ -1,0 +1,28 @@
+# 依赖
+node_modules/
+package-lock.json
+yarn.lock
+
+# 环境变量和配置（包含敏感信息）
+.env
+.env.local
+config.local.yaml
+
+# 构建输出
+dist/
+build/
+
+# 日志
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 操作系统
+.DS_Store
+Thumbs.db
+

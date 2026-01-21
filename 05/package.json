@@ -1,0 +1,19 @@
+{
+  "name": "ai-comparison-system-v05",
+  "version": "5.0.0",
+  "description": "AI实现逻辑对比系统 v05 - n8n风格节点展示",
+  "type": "module",
+  "scripts": {
+    "install": "node install.js",
+    "start": "node start.js",
+    "init:db": "node database/init.js",
+    "install:backend": "cd backend && npm install",
+    "install:frontend": "cd frontend && npm install",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+

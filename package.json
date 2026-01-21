@@ -1,0 +1,13 @@
+{
+  "name": "ai-evolution-system",
+  "version": "1.0.0",
+  "description": "AI自主学习与协作进化系统 - 统一启动脚本",
+  "type": "module",
+  "scripts": {
+    "start": "node start.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+

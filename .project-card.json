@@ -1,0 +1,18 @@
+﻿{
+    "stage":  "experiment",
+    "created_at":  "2026-01-18",
+    "id":  "自动进化的AI",
+    "tags":  [
+
+             ],
+    "category":  "",
+    "name":  "自动进化的AI",
+    "summary":  "",
+    "history":  [
+                    {
+                        "date":  "2026-01-18",
+                        "note":  "Initialized",
+                        "stage":  "experiment"
+                    }
+                ]
+}
